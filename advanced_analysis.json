@@ -1,0 +1,28 @@
+{
+  "files/List_FirstValue.json": {
+    "success": true,
+    "method": "plain_json",
+    "key": null,
+    "data": [
+      "WKSPUPZ"
+    ]
+  },
+  "files/Array_Int_AutoSaveGame.json": {
+    "success": false,
+    "method": "encrypted_unknown",
+    "key": null,
+    "data": null
+  },
+  "files/List_GlobalValue.json": {
+    "success": false,
+    "method": "encrypted_unknown",
+    "key": null,
+    "data": null
+  },
+  "files/List_Book_CoreAbility.json": {
+    "success": false,
+    "method": "encrypted_unknown",
+    "key": null,
+    "data": null
+  }
+}
